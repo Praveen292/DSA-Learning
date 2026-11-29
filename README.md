@@ -322,5 +322,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0203-remove-linked-list-elements](https://github.com/Praveen292/DSA-Learning/tree/master/0203-remove-linked-list-elements) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Praveen292/DSA-Learning/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+## Recursion
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/Praveen292/DSA-Learning/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
