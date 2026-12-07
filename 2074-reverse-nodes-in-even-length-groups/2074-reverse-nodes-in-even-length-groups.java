@@ -60,7 +60,7 @@ class Solution {
 
             size++;
         }
-        return dummy.next;
+        return head;
     }
 
 }
