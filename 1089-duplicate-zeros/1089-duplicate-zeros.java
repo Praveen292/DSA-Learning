@@ -8,10 +8,10 @@ class Solution {
                     arr[j] = arr[j-1];
                 }
 
-               if(i+1 < n){
-                arr[i+1] = 0;
-                i++;
-               }
+                if(i+1<n){
+                    arr[i+1] = 0;
+                    i++;
+                }
             }
         }
     }
