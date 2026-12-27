@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Praveen292/DSA-Learning/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Praveen292/DSA-Learning/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/Praveen292/DSA-Learning/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/Praveen292/DSA-Learning/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/Praveen292/DSA-Learning/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Praveen292/DSA-Learning/tree/master/0525-contiguous-array) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Praveen292/DSA-Learning/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Praveen292/DSA-Learning/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Praveen292/DSA-Learning/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Praveen292/DSA-Learning/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0496-next-greater-element-i](https://github.com/Praveen292/DSA-Learning/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/Praveen292/DSA-Learning/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Praveen292/DSA-Learning/tree/master/0525-contiguous-array) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Praveen292/DSA-Learning/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -327,10 +329,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/Praveen292/DSA-Learning/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Praveen292/DSA-Learning/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Praveen292/DSA-Learning/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/Praveen292/DSA-Learning/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Praveen292/DSA-Learning/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/Praveen292/DSA-Learning/tree/master/0496-next-greater-element-i) |
 ## Quicksort
 |  |
 | ------- |
