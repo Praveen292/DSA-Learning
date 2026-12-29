@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Praveen292/DSA-Learning/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Praveen292/DSA-Learning/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Praveen292/DSA-Learning/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/Praveen292/DSA-Learning/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Praveen292/DSA-Learning/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Praveen292/DSA-Learning/tree/master/0055-jump-game) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Praveen292/DSA-Learning/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Praveen292/DSA-Learning/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Praveen292/DSA-Learning/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Praveen292/DSA-Learning/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/Praveen292/DSA-Learning/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Praveen292/DSA-Learning/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/Praveen292/DSA-Learning/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Praveen292/DSA-Learning/tree/master/0160-intersection-of-two-linked-lists) |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Praveen292/DSA-Learning/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/Praveen292/DSA-Learning/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Praveen292/DSA-Learning/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Praveen292/DSA-Learning/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Praveen292/DSA-Learning/tree/master/0242-valid-anagram) |
@@ -280,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Praveen292/DSA-Learning/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/Praveen292/DSA-Learning/tree/master/0006-zigzag-conversion) |
 | [0013-roman-to-integer](https://github.com/Praveen292/DSA-Learning/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/Praveen292/DSA-Learning/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Praveen292/DSA-Learning/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Praveen292/DSA-Learning/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Praveen292/DSA-Learning/tree/master/0151-reverse-words-in-a-string) |
